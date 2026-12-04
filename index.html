@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>SHERARD — DJ y productor musical | Sitio oficial</title>
+    <meta name="description" content="Sitio oficial de SHERARD, DJ y productor musical. Música, próximas fechas, videos, biografía y material de prensa.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Syne', 'sans-serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#080808',
+                        darkCard: '#111111',
+                        accent: '#ffffff',
+                        muted: '#737373',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="selection:bg-white selection:text-black">
+
+    <div id="intro-screen" class="intro-screen" aria-label="SHERARD">
+        <div class="intro-mark-wrap">
+            <img src="img/sherard-symbol.png" alt="SHERARD" class="intro-mark">
+            <span class="intro-wordmark">SHERARD</span>
+        </div>
+        <button class="intro-skip" id="intro-skip" type="button" aria-label="Saltar introducción">SKIP INTRO ↗</button>
+    </div>
+
+    <div class="grain-overlay"></div>
+
+    <a class="sr-only focus:not-sr-only" href="#main-content">Ir al contenido principal</a>
+    <header class="fixed top-0 left-0 w-full z-40 bg-darkBg/80 backdrop-blur-md border-b border-white/5 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#inicio" class="font-display font-extrabold text-2xl tracking-tighter hover:opacity-80 transition-opacity">
+                SHERARD<span class="text-xs text-muted font-normal ml-1">.</span>
+            </a>
+
+            <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-8 text-sm font-medium tracking-wider uppercase text-muted">
+                <a href="#events" class="hover:text-white transition-colors">Tour Dates</a>
+                <a href="#music" class="hover:text-white transition-colors">Music</a>
+                <a href="#youtube" class="hover:text-white transition-colors">YouTube</a>
+                <a href="#about" class="hover:text-white transition-colors">About</a>
+                <a href="#gallery" class="hover:text-white transition-colors">Gallery</a>
+                <a href="#contact" class="hover:text-white transition-colors">Booking</a>
+            </nav>
+
+            <div class="flex items-center gap-4 text-lg">
+                <a href="https://www.instagram.com/im_sherard/" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-white transition-colors p-2" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://open.spotify.com/artist/2tEKz7C2rRTKF8lT4F3wJo" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-white transition-colors p-2" aria-label="Spotify">
+                    <i class="fa-brands fa-spotify"></i>
+                </a>
+                <a href="https://www.youtube.com/@_sherard" target="_blank" rel="noopener noreferrer" class="text-muted hover:text-white transition-colors p-2" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+    <section id="inicio" aria-labelledby="hero-title" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        
+        <div class="absolute inset-0 z-0">
+            <div class="hero-visual">
+                                                    <!-- FOTO HERO: cambiar este archivo para reemplazar la imagen principal -->
+                    <img src="img/sherard-profile-front.png"
+                     alt="Sherard — press portrait"
+                     class="hero-photo" />
+                <div class="hero-chroma" aria-hidden="true"></div>
+                <div class="hero-scanline" aria-hidden="true"></div>
+            </div>
+            <div class="absolute inset-0 bg-gradient-to-t from-darkBg via-darkBg/45 to-darkBg/10"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-darkBg via-transparent to-darkBg"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-6 text-center py-20 flex flex-col items-center">
+            <span class="inline-block px-4 py-1.5 rounded-full border border-white/10 text-xs font-semibold uppercase tracking-widest text-neutral-400 bg-white/5 backdrop-blur-sm mb-6">
+                Music Producer & DJ
+            </span>
+            <h1 id="hero-title" class="font-display text-6xl sm:text-8xl md:text-9xl font-extrabold tracking-tight uppercase leading-none mb-6">
+                SHERARD
+            </h1>
+            <p class="text-base sm:text-xl text-neutral-400 max-w-2xl font-light leading-relaxed mb-10">
+                Electronic soundscapes, melodic techno & immersive club experiences.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+                <a href="#events" class="px-8 py-4 bg-white text-black font-semibold text-sm uppercase tracking-wider rounded-lg hover:bg-neutral-200 transition-all text-center">
+                    Próximas Fechas
+                </a>
+                <a href="#music" class="px-8 py-4 bg-transparent border border-white/20 text-white font-semibold text-sm uppercase tracking-wider rounded-lg hover:bg-white/10 transition-all text-center backdrop-blur-sm">
+                    Escuchar Música
+                </a>
+            </div>
+        </div>
+
+        <a href="#events" class="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted hover:text-white transition-colors flex flex-col items-center gap-2">
+            <span class="text-[10px] uppercase tracking-widest">Scroll</span>
+            <i class="fa-solid fa-arrow-down text-xs animate-bounce"></i>
+        </a>
+    </section>
+
+    <section id="events" class="py-24 max-w-5xl mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-white/10">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-muted font-semibold">Live Performance</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight mt-1">
+                    Próximos Eventos
+                </h2>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+
+            <div class="bg-darkCard p-6 rounded-xl border border-white/5 border-glow flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-6">
+                    <div class="text-center w-16 flex-shrink-0">
+                        <span class="block font-display text-2xl font-bold leading-none">15</span>
+                        <span class="text-xs uppercase tracking-widest text-muted font-medium">NOV</span>
+                    </div>
+                    <div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
+                    <div>
+                        <h3 class="font-semibold text-lg sm:text-xl text-white">Crobar Club</h3>
+                        <p class="text-sm text-muted">Buenos Aires, Argentina</p>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between sm:justify-end gap-4 mt-2 sm:mt-0 pt-4 sm:pt-0 border-t sm:border-t-0 border-white/5">
+                    <span class="text-xs px-3 py-1 bg-white/5 border border-white/10 rounded-full text-neutral-300">Club Show</span>
+                    <a href="https://instagram.com/im_sherard" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white text-black text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-neutral-200 transition-all text-center">
+                        Tickets
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-darkCard p-6 rounded-xl border border-white/5 border-glow flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-6">
+                    <div class="text-center w-16 flex-shrink-0">
+                        <span class="block font-display text-2xl font-bold leading-none">28</span>
+                        <span class="text-xs uppercase tracking-widest text-muted font-medium">NOV</span>
+                    </div>
+                    <div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
+                    <div>
+                        <h3 class="font-semibold text-lg sm:text-xl text-white">The Bow</h3>
+                        <p class="text-sm text-muted">Buenos Aires, Argentina</p>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between sm:justify-end gap-4 mt-2 sm:mt-0 pt-4 sm:pt-0 border-t sm:border-t-0 border-white/5">
+                    <span class="text-xs px-3 py-1 bg-white/5 border border-white/10 rounded-full text-neutral-300">Mainstage</span>
+                    <a href="https://instagram.com/im_sherard" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white text-black text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-neutral-200 transition-all text-center">
+                        Tickets
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-darkCard p-6 rounded-xl border border-white/5 border-glow flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="flex items-center gap-6">
+                    <div class="text-center w-16 flex-shrink-0">
+                        <span class="block font-display text-2xl font-bold leading-none">12</span>
+                        <span class="text-xs uppercase tracking-widest text-muted font-medium">DIC</span>
+                    </div>
+                    <div class="h-10 w-[1px] bg-white/10 hidden sm:block"></div>
+                    <div>
+                        <h3 class="font-semibold text-lg sm:text-xl text-white">La Estación Park</h3>
+                        <p class="text-sm text-muted">Córdoba, Argentina</p>
+                    </div>
+                </div>
+                <div class="flex items-center justify-between sm:justify-end gap-4 mt-2 sm:mt-0 pt-4 sm:pt-0 border-t sm:border-t-0 border-white/5">
+                    <span class="text-xs px-3 py-1 bg-white/5 border border-white/10 rounded-full text-neutral-300">Open Air</span>
+                    <a href="https://instagram.com/im_sherard" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 bg-white text-black text-xs font-bold uppercase tracking-wider rounded-lg hover:bg-neutral-200 transition-all text-center">
+                        Tickets
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="music" class="py-24 bg-darkCard/50 border-y border-white/5 relative z-10">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="mb-12 text-center">
+                <span class="text-xs uppercase tracking-widest text-muted font-semibold">Discografía</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight mt-1">
+                    Últimos Releases
+                </h2>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-darkCard p-4 sm:p-6 rounded-2xl border border-white/10 shadow-2xl">
+                <iframe
+                        title="Reproductor de Spotify de SHERARD"
+                        style="border-radius:12px; border:0" 
+                        src="https://open.spotify.com/embed/artist/2tEKz7C2rRTKF8lT4F3wJo?utm_source=generator&theme=0&si=11675ff40f73400f" 
+                        width="100%" 
+                        height="352" 
+                        frameBorder="0" 
+                        allowfullscreen 
+                        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+                        loading="lazy">
+                </iframe>
+            </div>
+            
+            <div class="text-center mt-8">
+                <a href="https://open.spotify.com/artist/2tEKz7C2rRTKF8lT4F3wJo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-muted hover:text-white transition-colors">
+                    <i class="fa-brands fa-spotify text-white"></i> Seguir en Spotify Artist Profile &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="youtube" aria-labelledby="youtube-title" class="py-24 max-w-5xl mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-white/10">
+            <div>
+                <span class="text-xs uppercase tracking-widest text-muted font-semibold">Visuals & Live Sets</span>
+                <h2 id="youtube-title" class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight mt-1">
+                    YouTube
+                </h2>
+            </div>
+            <a href="https://www.youtube.com/@_sherard" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs uppercase tracking-wider font-semibold text-white bg-white/5 border border-white/10 px-4 py-2.5 rounded-lg hover:bg-white/10 transition-all mt-4 md:mt-0">
+                <i class="fa-brands fa-youtube"></i> Canal @_sherard &rarr;
+            </a>
+        </div>
+
+        <div class="max-w-4xl mx-auto bg-darkCard p-4 sm:p-6 rounded-2xl border border-white/10 border-glow shadow-2xl">
+            <div class="video-wrapper">
+                <iframe
+                    src="https://www.youtube.com/embed/JgBLad2v_co"
+                    title="SHERARD — video en YouTube"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title" class="py-24 max-w-5xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="relative group">
+                <div class="absolute -inset-1 bg-gradient-to-r from-white/20 to-neutral-500/20 rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+                                                    <!-- FOTO BIOGRAFÍA: cambiar este archivo para reemplazar la imagen de la bio -->
+                <img src="img/sherard-profile-side.png" 
+                     alt="Sherard Production Studio" 
+                     class="relative rounded-xl border border-white/10 w-full h-[440px] object-cover object-top" />
+            </div>
+            <div>
+                <span class="text-xs uppercase tracking-widest text-muted font-semibold">Bio</span>
+                <h2 id="about-title" class="font-display text-4xl font-extrabold uppercase tracking-tight mt-1 mb-6">
+                    Sherard Sound
+                </h2>
+                <p class="text-neutral-400 font-light leading-relaxed mb-4">
+                    Productor y DJ enfocado en ritmos hipnóticos, grooves potentes y atmósferas envolventes. Con una propuesta sonora de vanguardia, sus sets recorren matices del Melodic Techno y Techno de club.
+                </p>
+                <p class="text-neutral-400 font-light leading-relaxed mb-8">
+                    Presente en las principales cabinas de la escena nocturna nacional, elevando la energía de la pista de baile en cada presentación.
+                </p>
+                
+                <div class="flex gap-4">
+                    <a href="https://instagram.com/im_sherard" target="_blank" rel="noopener noreferrer" class="px-6 py-3 bg-white/5 border border-white/10 rounded-lg text-xs font-semibold uppercase tracking-wider hover:bg-white/10 transition-all">
+                        Instagram Profile
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title" class="py-24 bg-darkCard/50 border-y border-white/5 relative z-10">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 pb-6 border-b border-white/10">
+                <div>
+                    <span class="text-xs uppercase tracking-widest text-muted font-semibold">Press & Visuals</span>
+                    <h2 id="gallery-title" class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight mt-1">
+                        Galería
+                    </h2>
+                </div>
+            
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                
+                <div class="md:col-span-2 gallery-card group relative overflow-hidden rounded-xl border border-white/10 bg-darkCard cursor-zoom-in aspect-[16/9]">
+                    <!-- FOTO GALERÍA: sherard-newspaper.webp -->
+                    <img src="img/sherard-newspaper.webp" alt="Sherard leyendo una edición especial del periódico" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-xs uppercase tracking-widest text-white/80 font-medium">Lollapalooza</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/10 bg-darkCard cursor-zoom-in aspect-[3/4]">
+                                                        <!-- FOTO GALERÍA: sherard-profile-side.png -->
+                    <img src="img/sherard-profile-side.png" alt="Sherard Portrait Profile" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-xs uppercase tracking-widest text-white/80 font-medium">Retrato de perfil</span>
+                    </div>
+                </div>
+
+                <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/10 bg-darkCard cursor-zoom-in aspect-[3/4]">
+                                                        <!-- FOTO GALERÍA: sherard-profile-front.png -->
+                    <img src="img/sherard-profile-front.png" alt="Sherard Full Body" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                        <span class="text-xs uppercase tracking-widest text-white/80 font-medium">Retrato frontal</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer id="contact" class="bg-black border-t border-white/10 pt-20 pb-12 relative z-10">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-widest text-muted font-semibold">Management & Press</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-extrabold uppercase tracking-tight mt-2 mb-4">
+                    Bookings
+                </h2>
+                <p class="text-muted text-sm font-light mb-8">
+                    Para contrataciones, fechas de tour, prensa o consultas generales:
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
+                    <a href="mailto:booking@imsherard.com" class="inline-block text-xl sm:text-2xl font-mono border-b border-white/40 hover:border-white text-white transition-all pb-1">
+                        booking@imsherard.com
+                    </a>
+                    <button type="button" id="copy-email-btn" data-email="booking@imsherard.com" class="px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-xs uppercase tracking-wider text-neutral-300 hover:text-white hover:bg-white/10 transition-all">
+                        Copiar
+                    </button>
+                </div>
+
+                <div class="flex justify-center gap-6 text-xl">
+                    <a href="https://www.instagram.com/im_sherard/" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:bg-white/10 transition-all">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://open.spotify.com/artist/2tEKz7C2rRTKF8lT4F3wJo" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:bg-white/10 transition-all">
+                        <i class="fa-brands fa-spotify"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@_sherard" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-neutral-400 hover:text-white hover:bg-white/10 transition-all">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-muted gap-4">
+                <p>&copy; 2026 SHERARD. All rights reserved.</p>
+                <p>Designed for Electronic Music Scene</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-md hidden items-center justify-center p-6">
+        <button id="lightbox-close" class="absolute top-6 right-8 text-white/70 hover:text-white text-4xl leading-none cursor-pointer" aria-label="Cerrar">&times;</button>
+        <img id="lightbox-img" src="" alt="Vista ampliada" class="max-w-[92vw] max-h-[88vh] rounded-xl border border-white/10 shadow-2xl object-contain">
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
